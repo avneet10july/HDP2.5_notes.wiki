@@ -16,6 +16,10 @@ ssh -p 2222 root@localhost
 Then:
 ./start_ambari.sh --> inside ssh machine
 
+
+Reference: https://community.hortonworks.com/articles/58458/installing-docker-version-of-sandbox-on-mac.html
+
+
 Then 
 /etc/init.d/startup_script start to start all services
 
